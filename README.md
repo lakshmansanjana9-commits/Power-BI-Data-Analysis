@@ -23,6 +23,8 @@ This dashboard focuses on analyzing Adidas sales performance and understanding b
 
 **Objective:** To understand sales patterns, identify strong-performing areas, and support better business decisions through data-driven insights.
 
+"C:\Users\laksh\Downloads\Adidas sales dashboard.jpg"
+
 ### 2. Impact of COVID-19 on Students Dashboard
 
 This dashboard explores how the COVID-19 pandemic affected students and their educational experiences.
@@ -36,6 +38,8 @@ This dashboard explores how the COVID-19 pandemic affected students and their ed
 - Present the findings using interactive charts and graphs.
 
 **Objective:** To understand the effects of the pandemic on students and explore the patterns revealed by the dataset.
+
+"C:\Users\laksh\Downloads\Impact of covid 19 dashboard.jpg"
 
 ### 3. Movie Insights Dashboard
 
@@ -51,6 +55,8 @@ This dashboard provides an analytical overview of movie-related data through int
 
 **Objective:** To transform movie data into meaningful visual insights and make it easier to understand different patterns and trends in the movie industry.
 
+"C:\Users\laksh\Downloads\Movie insights dashboard.jpg"
+
 ### 4. Retail India Sales Analysis Dashboard
 
 This dashboard focuses on analyzing retail sales data in India to understand business performance, sales distribution, and customer-related patterns.
@@ -65,6 +71,8 @@ This dashboard focuses on analyzing retail sales data in India to understand bus
 
 **Objective:** To understand retail business performance, explore sales patterns, and generate insights that can help improve business decision-making.
 
+"C:\Users\laksh\Downloads\Retail India sales dashboard.jpg"
+
 ### 5. UK Road Accident Analysis Dashboard
 
 This dashboard focuses on analyzing road accident data in the United Kingdom to understand accident patterns and explore factors associated with road safety.
@@ -78,6 +86,8 @@ This dashboard focuses on analyzing road accident data in the United Kingdom to 
 - Identify trends that can help support road safety analysis.
 
 **Objective:** To explore road accident patterns and understand the data from different perspectives to support better road safety awareness and analysis.
+
+"C:\Users\laksh\Downloads\UK Road accident dashboard.jpg"
 
 ## 🛠️ Tools & Technologies
 
